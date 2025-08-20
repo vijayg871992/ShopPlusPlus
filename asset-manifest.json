@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/shopplusplus/static/css/main.a19c64b5.css",
+    "main.js": "/shopplusplus/static/js/main.cca3314d.js",
+    "static/js/453.8ab44547.chunk.js": "/shopplusplus/static/js/453.8ab44547.chunk.js",
+    "index.html": "/shopplusplus/index.html",
+    "main.a19c64b5.css.map": "/shopplusplus/static/css/main.a19c64b5.css.map",
+    "main.cca3314d.js.map": "/shopplusplus/static/js/main.cca3314d.js.map",
+    "453.8ab44547.chunk.js.map": "/shopplusplus/static/js/453.8ab44547.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a19c64b5.css",
+    "static/js/main.cca3314d.js"
+  ]
+}
